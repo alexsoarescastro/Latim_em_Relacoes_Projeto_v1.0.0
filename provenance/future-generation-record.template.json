@@ -1,0 +1,21 @@
+{
+  "template_only": true,
+  "change_id": null,
+  "generated_at_utc": null,
+  "provider": null,
+  "interface": null,
+  "exact_model_id_returned": null,
+  "model_snapshot": null,
+  "temperature": null,
+  "top_p": null,
+  "seed": null,
+  "request_id": null,
+  "input_files_and_sha256": [],
+  "prompt_file": null,
+  "output_file": null,
+  "tools_and_versions": [],
+  "modified_files": [],
+  "human_review": { "reviewer": null, "date": null, "scope": null },
+  "validation_commands_and_results": [],
+  "unavailable_fields_reason": null
+}

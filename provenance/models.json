@@ -1,0 +1,41 @@
+{
+  "scope": "HTML revision guide only; separate booklet and video pipelines are out of scope",
+  "recorded_on": "2026-12-08",
+  "runtime_models": [],
+  "stages": [
+    {
+      "stage": "historical_content_and_generator",
+      "provider_context": "OpenAI assistant conversation",
+      "exact_model_id": null,
+      "model_snapshot": null,
+      "temperature": null,
+      "seed": null,
+      "request_ids": null,
+      "full_prompt_logs_available": false,
+      "status": "unknown_model_metadata",
+      "evidence": "Recovered generator and selected user requirements; no per-request metadata",
+      "artifacts": ["archive/legacy/build.py", "archive/legacy/check.js"]
+    },
+    {
+      "stage": "repository_packaging_and_refactoring",
+      "date": "2026-12-08",
+      "interface": "Codex",
+      "provider_context": "OpenAI",
+      "declared_model_family": "GPT-6-based (environment declaration)",
+      "exact_model_id": null,
+      "model_snapshot": null,
+      "temperature": null,
+      "seed": null,
+      "request_ids": null,
+      "status": "family_declared_exact_identifier_unavailable",
+      "evidence": "Assistant environment declaration; not an independently verified API log",
+      "roles": ["implementation refactoring", "test authoring", "documentation drafting", "release preparation"]
+    }
+  ],
+  "reproducibility": {
+    "deterministic_build_from_source": true,
+    "historical_generation_replay": false,
+    "model_weights_required": false,
+    "api_key_required": false
+  }
+}

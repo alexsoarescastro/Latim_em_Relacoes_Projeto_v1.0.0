@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you reference this educational software project, cite the release and retain the AI-assistance and source-attribution disclosures."
+type: software
+title: "Latim em relações: an offline guide to Latin morphosyntax"
+authors:
+  - family-names: Castro
+    given-names: Alex
+version: 1.0.0
+date-released: 2026-12-08
+abstract: "A Portuguese-language educational web application with worked Latin syntactic analyses, reference tables and practice questions. Project direction by Alex Castro; implementation and content drafting assisted by AI."
+keywords:
+  - educational software
+  - Latin
+  - morphosyntax
+  - offline learning
+  - AI-assisted development

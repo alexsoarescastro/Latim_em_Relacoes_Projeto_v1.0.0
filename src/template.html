@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guia interativo de morfossintaxe latina: oito tópicos, exemplos analisados e exercícios comentados. Funciona offline.">
+  <meta name="color-scheme" content="light">
+  <title>Latim em relações · Revisão dos tópicos 0–7</title>
+  <style>@@STYLES@@</style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="layout">
+    <aside class="sidebar">
+      <p class="brand">LATIM</p>
+      <p class="subtitle">Forma, função e sentido.</p>
+      <div class="needs-js" hidden>
+        <label for="search">Buscar nas explicações</label>
+        <input id="search" type="search" placeholder="Ex.: dativo, reddetis, passiva">
+        <p id="searchStatus" role="status"></p>
+      </div>
+      <nav aria-label="Tópicos da revisão">@@NAVIGATION@@</nav>
+      <div class="side-actions needs-js" hidden>
+        <button id="expand" type="button" aria-expanded="false">Abrir análises</button>
+        <button id="print" type="button">Imprimir / PDF</button>
+      </div>
+      <p class="small">Funciona sem internet. As referências externas abrem em outra aba. Suas respostas não são enviadas nem salvas.</p>
+    </aside>
+    <main id="conteudo" tabindex="-1">
+      <header class="hero">
+        <span class="eyebrow">Letras · Língua Latina · Tópicos 0 a 7</span>
+        <h1>Entenda a forma.<br>Reconstrua a frase.</h1>
+        <p class="lead">Um guia de morfossintaxe para estudar com método: comece pelo verbo, reúna os sintagmas e descubra como cada escolha constrói o sentido.</p>
+        <div class="pills"><span>8 tópicos</span><span>Exemplos passo a passo</span><span>Paradigmas de consulta</span><span>@@QUESTION_COUNT@@ questões comentadas</span></div>
+        <p>Escolha um tópico, tente analisar a frase antes de abrir a explicação e depois teste sua leitura em <a href="#pratica">Praticar</a>.</p>
+        <noscript><p class="note">O conteúdo, a navegação e as resoluções continuam disponíveis sem JavaScript. Ative-o para usar busca, pontuação e controles de impressão.</p></noscript>
+      </header>
+      <div id="empty" class="empty" role="status" hidden>Nenhuma seção encontrada. Tente outro termo ou limpe a busca.</div>
+      @@TOPICS@@
+      @@QUIZ@@
+      @@REFERENCES@@
+      <footer class="footer">Latim em relações · Projeto de estudo dirigido por Alex Castro · Edição 1.0.0<br>Conteúdo e implementação com assistência de IA. Consulte as fontes e os critérios de revisão.</footer>
+    </main>
+  </div>
+  <script>@@SCRIPT@@</script>
+</body>
+</html>

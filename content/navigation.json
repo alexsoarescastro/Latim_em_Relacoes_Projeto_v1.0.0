@@ -1,0 +1,50 @@
+[
+  {
+    "id": "t0",
+    "label": "0 · Fundamentos"
+  },
+  {
+    "id": "t1",
+    "label": "1 · Nominativo e acusativo"
+  },
+  {
+    "id": "t2",
+    "label": "2 · Expansões do nome"
+  },
+  {
+    "id": "t3",
+    "label": "3 · Formas do relato"
+  },
+  {
+    "id": "t4",
+    "label": "4 · Expansões do verbo"
+  },
+  {
+    "id": "t5",
+    "label": "5 · Comparação"
+  },
+  {
+    "id": "t6",
+    "label": "6 · Passiva e depoentes"
+  },
+  {
+    "id": "t7",
+    "label": "7 · Dêiticos e anafóricos"
+  },
+  {
+    "id": "tabelas",
+    "label": "Tabelas de consulta"
+  },
+  {
+    "id": "sintese",
+    "label": "Análise integrada"
+  },
+  {
+    "id": "pratica",
+    "label": "Praticar"
+  },
+  {
+    "id": "fontes",
+    "label": "Fontes"
+  }
+]

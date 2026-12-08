@@ -1,0 +1,13 @@
+{
+  "name": "latim-em-relacoes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline Latin learning guide; npm is only needed for optional browser tests.",
+  "scripts": {
+    "test": "node --test tests/logic.test.cjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": { "playwright": "1.62.1" },
+  "overrides": { "playwright-core": "1.62.1", "fsevents": "2.3.2" }
+}

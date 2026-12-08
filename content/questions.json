@@ -1,0 +1,194 @@
+[
+  {
+    "id": "q0",
+    "topic": 0,
+    "prompt": "Em puellae, uma terminação basta para determinar a função?",
+    "options": [
+      "Sim: sempre sujeito plural.",
+      "Não: há mais de uma análise possível.",
+      "Sim: sempre genitivo singular."
+    ],
+    "answer": 1,
+    "explanation": "Puellae pode ser nominativo/vocativo plural, genitivo ou dativo singular. Verbo, regência e dependências decidem."
+  },
+  {
+    "id": "q1",
+    "topic": 1,
+    "prompt": "Em Lupum leaena sequitur, qual é o sujeito?",
+    "options": [
+      "lupum",
+      "leaena",
+      "sequitur"
+    ],
+    "answer": 1,
+    "explanation": "Sequitur é depoente, 3ª singular; leaena é nominativo. Lupum é objeto acusativo, mesmo vindo primeiro."
+  },
+  {
+    "id": "q2",
+    "topic": 1,
+    "prompt": "Qual plural mantém a relação em Puella poetam laudat?",
+    "options": [
+      "Puellae poetae laudant.",
+      "Puellas poetas laudant.",
+      "Puellae poetas laudant."
+    ],
+    "answer": 2,
+    "explanation": "O sujeito vai ao nominativo plural puellae; o objeto ao acusativo poetas; o verbo passa a laudant."
+  },
+  {
+    "id": "q3",
+    "topic": 2,
+    "prompt": "Por que bonus agricola está correto?",
+    "options": [
+      "Porque agricola é masculino.",
+      "Porque todo nome em -a é masculino.",
+      "Porque bonus não concorda."
+    ],
+    "answer": 0,
+    "explanation": "Agricola é masculino da 1ª declinação; bonus concorda em gênero, número e caso, sem precisar copiar a terminação."
+  },
+  {
+    "id": "q4",
+    "topic": 2,
+    "prompt": "Em filius vilici, vilici depende de quê?",
+    "options": [
+      "Do verbo, necessariamente.",
+      "De filius.",
+      "Da ordem das palavras."
+    ],
+    "answer": 1,
+    "explanation": "Vilici é genitivo singular: o filho do caseiro. É expansão do núcleo filius."
+  },
+  {
+    "id": "q5",
+    "topic": 3,
+    "prompt": "Qual é a análise de reddetis?",
+    "options": [
+      "Presente indicativo, 2ª plural.",
+      "Futuro indicativo, 2ª plural.",
+      "Perfeito indicativo, 3ª singular."
+    ],
+    "answer": 1,
+    "explanation": "Redd- + -ē- + -tis. O presente é redditis; o perfeito, reddidistis."
+  },
+  {
+    "id": "q6",
+    "topic": 3,
+    "prompt": "Legerant indica…",
+    "options": [
+      "uma leitura anterior a outro momento passado.",
+      "uma ordem para ler.",
+      "um futuro simples."
+    ],
+    "answer": 0,
+    "explanation": "Base perfeita leg- + -era- + -nt: mais-que-perfeito indicativo ativo, 3ª plural."
+  },
+  {
+    "id": "q7",
+    "topic": 3,
+    "prompt": "Em Legamus!, qual a leitura mais adequada?",
+    "options": [
+      "Nós leremos, obrigatoriamente.",
+      "Eles leem.",
+      "Leiamos!"
+    ],
+    "answer": 2,
+    "explanation": "Legamus é presente subjuntivo, 1ª plural, empregado como exortação."
+  },
+  {
+    "id": "q8",
+    "topic": 4,
+    "prompt": "Em Puellae liber est, o sujeito latino é…",
+    "options": [
+      "puellae.",
+      "liber.",
+      "implícito: ego."
+    ],
+    "answer": 1,
+    "explanation": "Liber é nominativo; puellae é dativo de posse. A tradução “a menina tem um livro” reorganiza a frase em português."
+  },
+  {
+    "id": "q9",
+    "topic": 4,
+    "prompt": "Qual par distingue localização e destino?",
+    "options": [
+      "in urbe / in urbem",
+      "cum amico / sine amico",
+      "librum / librum"
+    ],
+    "answer": 0,
+    "explanation": "In urbe = na cidade; in urbem = para dentro da cidade. O movimento por si só não determina o caso."
+  },
+  {
+    "id": "q10",
+    "topic": 5,
+    "prompt": "Complete: Puella prudentior est…",
+    "options": [
+      "puerum (sem preposição).",
+      "puero.",
+      "pueri, sempre."
+    ],
+    "answer": 1,
+    "explanation": "Puero é ablativo de comparação. Outra construção: quam puer, com nominativo como puella."
+  },
+  {
+    "id": "q11",
+    "topic": 5,
+    "prompt": "Prudentissimam em discipulam prudentissimam concorda com…",
+    "options": [
+      "o sujeito da oração.",
+      "o verbo.",
+      "discipulam."
+    ],
+    "answer": 2,
+    "explanation": "Ambos estão no acusativo feminino singular. O grau não elimina a flexão exigida pela função do sintagma."
+  },
+  {
+    "id": "q12",
+    "topic": 6,
+    "prompt": "A passiva de Magistra discipulos laudavit é…",
+    "options": [
+      "Discipuli a magistra laudantur.",
+      "Discipuli a magistra laudati sunt.",
+      "Discipulos a magistra laudatus est."
+    ],
+    "answer": 1,
+    "explanation": "O tempo deve continuar perfeito; o novo sujeito é masculino plural, daí laudati sunt."
+  },
+  {
+    "id": "q13",
+    "topic": 6,
+    "prompt": "Milites ducem secuti sunt significa…",
+    "options": [
+      "Os soldados seguiram o comandante.",
+      "Os soldados foram seguidos pelo comandante.",
+      "O comandante segue os soldados."
+    ],
+    "answer": 0,
+    "explanation": "Sequor é depoente. Milites é sujeito e ducem é objeto direto; secuti sunt tem sentido ativo."
+  },
+  {
+    "id": "q14",
+    "topic": 7,
+    "prompt": "Em Marcus libros suos legit, o possuidor básico é…",
+    "options": [
+      "uma terceira pessoa qualquer.",
+      "Marcus.",
+      "libros."
+    ],
+    "answer": 1,
+    "explanation": "Suos concorda com livros, mas remete ao sujeito Marcus como possuidor. Eius indicaria outro referente no uso básico contrastado."
+  },
+  {
+    "id": "q15",
+    "topic": 7,
+    "prompt": "Em Puella, quam magister laudavit, laeta est, por que quam?",
+    "options": [
+      "Porque toda relativa usa acusativo.",
+      "Porque puella é acusativo.",
+      "Porque é objeto de laudavit na relativa."
+    ],
+    "answer": 2,
+    "explanation": "O antecedente fornece gênero e número; a função na relativa fornece o caso. Puella é nominativo na principal; quam, acusativo na relativa."
+  }
+]

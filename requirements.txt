@@ -1,0 +1,2 @@
+# Build and structural tests use only the Python standard library (Python >=3.9).
+# No pip dependencies; this file intentionally contains no packages.

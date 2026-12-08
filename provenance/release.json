@@ -1,0 +1,42 @@
+{
+  "release": "1.0.0",
+  "recorded_on": "2026-12-08",
+  "build": {
+    "python_minimum": "3.9",
+    "third_party_python_packages": [],
+    "network_required": false,
+    "runtime_model_required": false,
+    "encoding": "UTF-8",
+    "line_endings": "LF"
+  },
+  "observed_environment": {
+    "python": "3.9.6",
+    "node": "v24.22.3",
+    "os": "macOS",
+    "architecture": "arm64",
+    "optional_playwright_package": "1.62.1"
+  },
+  "artifact": {
+    "path": "index.html",
+    "sha256": "dac2a4820830bda2d4a49cc97e5ed0728da705a20551415c330ea812c3559569",
+    "bytes": 92065
+  },
+  "validation": {
+    "python_tests": {
+      "passed": 11,
+      "failed": 0
+    },
+    "javascript_logic_tests": {
+      "passed": 11,
+      "failed": 0
+    },
+    "syntax_checks": "passed",
+    "legacy_reconstruction": "passed",
+    "source_output_equality": "passed",
+    "browser_scenarios": "not_completed_environment_blocked",
+    "visual_review": "not_completed_environment_blocked",
+    "hosted_ci": "not_run",
+    "independent_latin_review": "not_established",
+    "learning_outcome_study": "not_conducted"
+  }
+}

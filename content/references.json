@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Allen & Greenough · regras de sintaxe",
+    "url": "https://dcc.dickinson.edu/grammar/latin/important-rules-syntax",
+    "description": "Concordância, casos, referência pronominal e construções básicas.",
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "Allen & Greenough · comparação dos adjetivos",
+    "url": "https://dcc.dickinson.edu/grammar/latin/comparison-adjectives",
+    "description": "Formação regular, superlativos em -rimus/-limus e comparação analítica.",
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "Allen & Greenough · verbos depoentes",
+    "url": "https://dcc.dickinson.edu/grammar/latin/deponent-verbs",
+    "description": "Forma passiva, sentido ativo/reflexivo e comportamento das formas nominais.",
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "Allen & Greenough · demonstrativos",
+    "url": "https://dcc.dickinson.edu/grammar/latin/demonstrative-pronouns-paradigms",
+    "description": "Paradigmas de hic, ille, iste, is, idem e ipse.",
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "Allen & Greenough · relativos, interrogativos e indefinidos",
+    "url": "https://dcc.dickinson.edu/grammar/latin/relative-interrogative-and-indefinite-pronouns",
+    "description": "Distinções entre quis/qui, quidam, quisque e uterque.",
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "Ohio State University · dativo",
+    "url": "https://classics.osu.edu/Undergraduate-Studies/Latin-Program/Grammar/Cases/dative-case",
+    "description": "Usos do dativo e construção de posse.",
+    "checked": "2026-12-08"
+  },
+  {
+    "title": "Ohio State University · ablativo",
+    "url": "https://classics.osu.edu/Undergraduate-Studies/Latin-Program/Grammar/Cases/ablative-case-latin",
+    "description": "Meio, circunstância e relações expressas pelo ablativo.",
+    "checked": "2026-12-08"
+  }
+]

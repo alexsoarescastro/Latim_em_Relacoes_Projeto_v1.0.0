@@ -1,0 +1,21 @@
+{
+  "description": "Recovered legacy sources; baseline HTML reconstructed from the generator, not recovered from a historical HTML file.",
+  "source_files": [
+    {
+      "path": "archive/legacy/build.py",
+      "sha256": "b76149d547a868de334adf0aabff6ad115180e7e95b63154124a969fd7ad7058"
+    },
+    {
+      "path": "archive/legacy/check.js",
+      "sha256": "631bee2644e4d01c7e9f83db4df9bfd06644d5a4b4a268c72b190b9705984918"
+    }
+  ],
+  "reconstructed_baseline": {
+    "sha256": "2a958739b4554e978912ac4ad5f239447f24ca15d7fb62ccc59b98806e0111a0",
+    "examples": 22,
+    "tables": 28,
+    "quiz_questions": 16,
+    "build_date": "2026-12-08",
+    "model_metadata_available": false
+  }
+}
